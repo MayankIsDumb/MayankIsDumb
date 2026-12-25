@@ -1,46 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="846" height="228" viewBox="0 0 846 228" role="img" aria-labelledby="heading summary">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="312" viewBox="0 0 820 312" role="img" aria-labelledby="heading summary">
 <title id="heading">GitHub analytics — public and private aggregate metrics</title>
 <desc id="summary">28 distinct public and private repositories committed to this calendar month. 260 GitHub-recorded commits, 265 contribution events on 20 of 24 completed UTC dates, 4 active 7-day blocks of 4, peak activity block 104 contribution events, 01 Dec – 24 Dec 2026. Independent axis ranges: Commits 0 to 300, Peak activity week 0 to 150, Active weeks 0 to 4, Active days 0 to 24, Active repos 0 to 30. Only aggregate counts, not a score. Updated 2026-12-25T11:48:00+00:00.</desc>
-<text x="8" y="16" font-size="13" font-weight="550" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">Public + Private  /  Aggregate</text>
-<text x="838" y="16" font-size="13" font-weight="400" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">01 Dec – 24 Dec 2026  ·  MTD / UTC</text>
-<line x1="8.00" y1="25.00" x2="838.00" y2="25.00" stroke="#d0d7de" stroke-width="1"/>
-<line x1="319.00" y1="35.00" x2="319.00" y2="203.00" stroke="#d0d7de" stroke-width="1"/>
-<text x="8" y="43" font-size="14" font-weight="500" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#374151">Active repositories</text>
-<text x="8" y="73" font-size="31" font-weight="600" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#1f2328">28</text>
-<text x="52" y="72" font-size="13" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">with commits</text>
-<text x="8" y="96" font-size="14" font-weight="500" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#374151">Activity</text>
-<text x="8" y="126" font-size="31" font-weight="600" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#1f2328">20</text>
-<text x="52" y="125" font-size="12" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">/ 24 days · 265 contributions</text>
-<text x="8" y="149" font-size="14" font-weight="500" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#374151">Commits</text>
-<text x="8" y="179" font-size="31" font-weight="600" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#1f2328">260</text>
-<line x1="8.00" y1="82.00" x2="298.00" y2="82.00" stroke="#d0d7de" stroke-width="1"/>
-<line x1="8.00" y1="135.00" x2="298.00" y2="135.00" stroke="#d0d7de" stroke-width="1"/>
-<polygon points="595.00,102.00 609.27,112.36 603.82,129.14 586.18,129.14 580.73,112.36" fill="none" stroke="#d0d7de" stroke-width="1"/>
-<polygon points="595.00,87.00 623.53,107.73 612.63,141.27 577.37,141.27 566.47,107.73" fill="none" stroke="#d0d7de" stroke-width="1"/>
-<polygon points="595.00,72.00 637.80,103.09 621.45,153.41 568.55,153.41 552.20,103.09" fill="none" stroke="#d0d7de" stroke-width="1"/>
-<polygon points="595.00,57.00 652.06,98.46 630.27,165.54 559.73,165.54 537.94,98.46" fill="none" stroke="#8c959f" stroke-width="1"/>
-<line x1="595.00" y1="117.00" x2="595.00" y2="57.00" stroke="#d0d7de" stroke-width="1"/>
-<line x1="595.00" y1="117.00" x2="652.06" y2="98.46" stroke="#d0d7de" stroke-width="1"/>
-<line x1="595.00" y1="117.00" x2="630.27" y2="165.54" stroke="#d0d7de" stroke-width="1"/>
-<line x1="595.00" y1="117.00" x2="559.73" y2="165.54" stroke="#d0d7de" stroke-width="1"/>
-<line x1="595.00" y1="117.00" x2="537.94" y2="98.46" stroke="#d0d7de" stroke-width="1"/>
-<polygon points="595.00,65.00 634.56,104.14 630.27,165.54 565.61,157.45 541.74,99.70" fill="#7251c4" fill-opacity=".12" stroke="#7251c4" stroke-width="1.7" stroke-linejoin="round"/>
-<g><title>Commits: 260 (range 0–300)</title><circle cx="595.00" cy="65.00" r="2.8" fill="#8250df" stroke="#ffffff" stroke-width=".8"/></g>
-<g><title>Peak activity week: 104 (range 0–150)</title><circle cx="634.56" cy="104.14" r="2.8" fill="#8250df" stroke="#ffffff" stroke-width=".8"/></g>
-<g><title>Active weeks: 4 (range 0–4)</title><circle cx="630.27" cy="165.54" r="2.8" fill="#8250df" stroke="#ffffff" stroke-width=".8"/></g>
-<g><title>Active days: 20 (range 0–24)</title><circle cx="565.61" cy="157.45" r="2.8" fill="#8250df" stroke="#ffffff" stroke-width=".8"/></g>
-<g><title>Active repos: 28 (range 0–30)</title><circle cx="541.74" cy="99.70" r="2.8" fill="#8250df" stroke="#ffffff" stroke-width=".8"/></g>
-<text x="595" y="39" font-size="13" font-weight="550" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#1f2328">Commits</text>
-<text x="595" y="52" font-size="11" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">260  ·  0–300</text>
-<text x="747" y="89" font-size="13" font-weight="550" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#1f2328">Peak activity week</text>
-<text x="747" y="102" font-size="11" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">104  ·  0–150</text>
-<text x="669" y="183" font-size="13" font-weight="550" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#1f2328">Active weeks</text>
-<text x="669" y="196" font-size="11" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">4  ·  0–4</text>
-<text x="521" y="183" font-size="13" font-weight="550" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#1f2328">Active days</text>
-<text x="521" y="196" font-size="11" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">20  ·  0–24</text>
-<text x="438" y="89" font-size="13" font-weight="550" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#1f2328">Active repos</text>
-<text x="438" y="102" font-size="11" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">28  ·  0–30</text>
-<text x="8" y="220" font-size="11" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">Calendar month · completed UTC days</text>
-<text x="423" y="220" font-size="11" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">Updated 25 Dec 2026 11:48 UTC</text>
-<text x="838" y="220" font-size="11" font-weight="400" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">Independent axis ranges · not a score</text>
+<text x="8" y="21" font-size="13" font-weight="550" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">Public + Private  /  Aggregate</text>
+<text x="812" y="21" font-size="13" font-weight="400" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">01 Dec – 24 Dec 2026  ·  MTD / UTC</text>
+<line x1="8.00" y1="38.00" x2="812.00" y2="38.00" stroke="#d0d7de" stroke-width="1"/>
+<line x1="324.00" y1="53.00" x2="324.00" y2="279.00" stroke="#d0d7de" stroke-width="1"/>
+<text x="8" y="63" font-size="15" font-weight="500" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#374151">Active repositories</text>
+<text x="8" y="104" font-size="39" font-weight="600" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#1f2328">28</text>
+<text x="61" y="102" font-size="14" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">with commits</text>
+<text x="8" y="138" font-size="15" font-weight="500" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#374151">Activity</text>
+<text x="8" y="179" font-size="39" font-weight="600" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#1f2328">20</text>
+<text x="61" y="177" font-size="13" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">/ 24 days · 265 contributions</text>
+<text x="8" y="213" font-size="15" font-weight="500" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#374151">Commits</text>
+<text x="8" y="254" font-size="39" font-weight="600" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#1f2328">260</text>
+<line x1="8.00" y1="118.00" x2="301.00" y2="118.00" stroke="#d0d7de" stroke-width="1"/>
+<line x1="8.00" y1="193.00" x2="301.00" y2="193.00" stroke="#d0d7de" stroke-width="1"/>
+<polygon points="582.00,146.75 603.16,162.12 595.08,187.00 568.92,187.00 560.84,162.12" fill="none" stroke="#d0d7de" stroke-width="1"/>
+<polygon points="582.00,124.50 624.32,155.25 608.16,205.00 555.84,205.00 539.68,155.25" fill="none" stroke="#d0d7de" stroke-width="1"/>
+<polygon points="582.00,102.25 645.48,148.37 621.23,223.00 542.77,223.00 518.52,148.37" fill="none" stroke="#d0d7de" stroke-width="1"/>
+<polygon points="582.00,80.00 666.64,141.50 634.31,241.00 529.69,241.00 497.36,141.50" fill="none" stroke="#8c959f" stroke-width="1"/>
+<line x1="582.00" y1="169.00" x2="582.00" y2="80.00" stroke="#d0d7de" stroke-width="1"/>
+<line x1="582.00" y1="169.00" x2="666.64" y2="141.50" stroke="#d0d7de" stroke-width="1"/>
+<line x1="582.00" y1="169.00" x2="634.31" y2="241.00" stroke="#d0d7de" stroke-width="1"/>
+<line x1="582.00" y1="169.00" x2="529.69" y2="241.00" stroke="#d0d7de" stroke-width="1"/>
+<line x1="582.00" y1="169.00" x2="497.36" y2="141.50" stroke="#d0d7de" stroke-width="1"/>
+<polygon points="582.00,91.87 640.69,149.93 634.31,241.00 538.41,229.00 503.00,143.33" fill="#7251c4" fill-opacity=".12" stroke="#7251c4" stroke-width="1.7" stroke-linejoin="round"/>
+<g><title>Commits: 260 (range 0–300)</title><circle cx="582.00" cy="91.87" r="2.8" fill="#8250df" stroke="#ffffff" stroke-width=".8"/></g>
+<g><title>Peak activity week: 104 (range 0–150)</title><circle cx="640.69" cy="149.93" r="2.8" fill="#8250df" stroke="#ffffff" stroke-width=".8"/></g>
+<g><title>Active weeks: 4 (range 0–4)</title><circle cx="634.31" cy="241.00" r="2.8" fill="#8250df" stroke="#ffffff" stroke-width=".8"/></g>
+<g><title>Active days: 20 (range 0–24)</title><circle cx="538.41" cy="229.00" r="2.8" fill="#8250df" stroke="#ffffff" stroke-width=".8"/></g>
+<g><title>Active repos: 28 (range 0–30)</title><circle cx="503.00" cy="143.33" r="2.8" fill="#8250df" stroke="#ffffff" stroke-width=".8"/></g>
+<text x="582" y="57" font-size="13" font-weight="550" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#1f2328">Commits</text>
+<text x="582" y="73" font-size="11" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">260  ·  0–300</text>
+<text x="735" y="126" font-size="13" font-weight="550" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#1f2328">Peak activity week</text>
+<text x="735" y="142" font-size="11" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">104  ·  0–150</text>
+<text x="658" y="262" font-size="13" font-weight="550" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#1f2328">Active weeks</text>
+<text x="658" y="278" font-size="11" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">4  ·  0–4</text>
+<text x="506" y="262" font-size="13" font-weight="550" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#1f2328">Active days</text>
+<text x="506" y="278" font-size="11" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">20  ·  0–24</text>
+<text x="437" y="126" font-size="13" font-weight="550" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#1f2328">Active repos</text>
+<text x="437" y="142" font-size="11" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">28  ·  0–30</text>
+<text x="8" y="300" font-size="11" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">Calendar month · completed UTC days</text>
+<text x="410" y="300" font-size="11" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">Updated 25 Dec 2026 11:48 UTC</text>
+<text x="812" y="300" font-size="11" font-weight="400" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" fill="#57606a">Independent axis ranges · not a score</text>
 </svg>
