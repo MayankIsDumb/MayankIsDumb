@@ -1,5 +1,5 @@
 from datetime import datetime, timezone, timedelta
-import subprocess
+import subprocess, time
 from pathlib import Path
 
 today = datetime.now(timezone.utc).date()
@@ -8,8 +8,17 @@ weeks = []
 for i in range(8):
     day = start + timedelta(days=i*7)
     query = f'author:MayankIsDumb is:public author-date:{day}..{day+timedelta(days=6)}'
-    count = subprocess.check_output(['gh','api','-X','GET','search/commits','-f','q='+query,
-        '-f','per_page=1','--jq','if .incomplete_results then error("Incomplete search") else .total_count end'])
+    for attempt in range(4):
+        try:
+            count = subprocess.check_output([
+                'gh', 'api', '-X', 'GET', 'search/commits', '-f', 'q='+query,
+                '-f', f'per_page={attempt+1}', '--jq',
+                'if .incomplete_results then error("Incomplete search") else .total_count end'])
+            break
+        except subprocess.CalledProcessError:
+            if attempt == 3:
+                raise
+            time.sleep(5 * 2**attempt)
     weeks.append((day.strftime('%b %d'),int(count)))
 print(weeks)
 svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 216" width="960" height="216" font-family="monospace" fill="#fff2df">',
