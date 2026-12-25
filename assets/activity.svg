@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 216" width="960" height="216" font-family="monospace" fill="#fff2df">
 <rect width="960" height="216" fill="#151831"/>
-<text x="30" y="37" font-size="23" font-weight="bold">553 commits · public + private</text>
+<text x="30" y="37" font-size="23" font-weight="bold">572 commits · public + private</text>
 <text x="930" y="36" font-size="17" text-anchor="end" fill="#d4c5ef">8 weeks through Dec 25, 2026</text>
-<rect x="56" y="103" width="64" height="63" fill="#ac9bfb"/>
-<text x="88" y="93" text-anchor="middle" font-size="18">74</text>
+<rect x="56" y="106" width="64" height="60" fill="#ac9bfb"/>
+<text x="88" y="96" text-anchor="middle" font-size="18">74</text>
 <text x="88" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Oct 31</text>
-<rect x="168" y="86" width="64" height="80" fill="#ac9bfb"/>
-<text x="200" y="76" text-anchor="middle" font-size="18">94</text>
+<rect x="168" y="90" width="64" height="76" fill="#ac9bfb"/>
+<text x="200" y="80" text-anchor="middle" font-size="18">94</text>
 <text x="200" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Nov 07</text>
-<rect x="280" y="78" width="64" height="88" fill="#ffbe82"/>
-<text x="312" y="68" text-anchor="middle" font-size="18">103</text>
+<rect x="280" y="83" width="64" height="83" fill="#ac9bfb"/>
+<text x="312" y="73" text-anchor="middle" font-size="18">103</text>
 <text x="312" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Nov 14</text>
 <rect x="392" y="163" width="64" height="3" fill="#534f77"/>
 <text x="424" y="153" text-anchor="middle" font-size="18">0</text>
 <text x="424" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Nov 21</text>
-<rect x="504" y="107" width="64" height="59" fill="#ac9bfb"/>
-<text x="536" y="97" text-anchor="middle" font-size="18">69</text>
+<rect x="504" y="110" width="64" height="56" fill="#ac9bfb"/>
+<text x="536" y="100" text-anchor="middle" font-size="18">69</text>
 <text x="536" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Nov 28</text>
-<rect x="616" y="79" width="64" height="87" fill="#ac9bfb"/>
-<text x="648" y="69" text-anchor="middle" font-size="18">102</text>
+<rect x="616" y="84" width="64" height="82" fill="#ac9bfb"/>
+<text x="648" y="74" text-anchor="middle" font-size="18">102</text>
 <text x="648" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Dec 05</text>
-<rect x="728" y="148" width="64" height="18" fill="#ac9bfb"/>
-<text x="760" y="138" text-anchor="middle" font-size="18">21</text>
+<rect x="728" y="149" width="64" height="17" fill="#ac9bfb"/>
+<text x="760" y="139" text-anchor="middle" font-size="18">21</text>
 <text x="760" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Dec 12</text>
-<rect x="840" y="89" width="64" height="77" fill="#ac9bfb"/>
-<text x="872" y="79" text-anchor="middle" font-size="18">90</text>
+<rect x="840" y="78" width="64" height="88" fill="#ffbe82"/>
+<text x="872" y="68" text-anchor="middle" font-size="18">109</text>
 <text x="872" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Dec 19</text>
 </svg>
