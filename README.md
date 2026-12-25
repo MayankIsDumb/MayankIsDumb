@@ -8,6 +8,6 @@ Outside Minecraft, I built [LarpBoard](https://github.com/MayankIsDumb/larpboard
 
 ### Commit activity
 
-![Public commits by week over the last eight weeks](assets/activity.svg)
+![Public and private commits by week over the last eight weeks](assets/activity.svg)
 
 ![A cat at a laptop says “just a tiny fix” and gets 37 compilation errors as the room catches fire.](assets/fix.png)
