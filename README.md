@@ -6,10 +6,8 @@ I'm **Mayank Singh Negi**. I build Minecraft mods with Java and Fabric at **Afkz
 
 Outside Minecraft, I built [LarpBoard](https://github.com/MayankIsDumb/larpboard), an Android keyboard that turns everyday text into Gen Z slang offline.
 
-### Commit activity
+### GitHub analytics
 
-> *I keep most commits private. The green squares are your only clues.*
-
-![Public and private commits by week over the last eight weeks](assets/activity.svg)
+![Public GitHub metrics: repositories, activity and commits with an accurately scaled radar chart](assets/profile-analytics.svg)
 
 ![A cat at a laptop says “just a tiny fix” and gets 37 compilation errors as the room catches fire.](assets/fix.gif)
