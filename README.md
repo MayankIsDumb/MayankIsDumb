@@ -6,8 +6,14 @@ I'm **Mayank Singh Negi**. I build Minecraft mods with Java and Fabric at **Afkz
 
 Outside Minecraft, I built [LarpBoard](https://github.com/MayankIsDumb/larpboard), an Android keyboard that turns everyday text into Gen Z slang offline.
 
-### GitHub analytics
+### GitHub Analytics
 
-![Public GitHub metrics: repositories, activity and commits with an accurately scaled radar chart](assets/profile-analytics.svg)
+<sub>Most of my work happens behind closed doors.</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-analytics.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-analytics-light.svg">
+  <img alt="Public and private aggregate GitHub repository, contribution activity and commit metrics with separately scaled radar" src="assets/profile-analytics-light.svg" width="820">
+</picture>
 
 ![A cat at a laptop says “just a tiny fix” and gets 37 compilation errors as the room catches fire.](assets/fix.gif)
