@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 216" width="960" height="216" font-family="monospace" fill="#fff2df">
+<rect width="960" height="216" fill="#151831"/>
+<text x="30" y="37" font-size="23" font-weight="bold">16 public commits</text>
+<text x="930" y="36" font-size="17" text-anchor="end" fill="#d4c5ef">8 weeks through Dec 25, 2026</text>
+<rect x="56" y="163" width="64" height="3" fill="#534f77"/>
+<text x="88" y="153" text-anchor="middle" font-size="18">0</text>
+<text x="88" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Oct 31</text>
+<rect x="168" y="78" width="64" height="88" fill="#ffbe82"/>
+<text x="200" y="68" text-anchor="middle" font-size="18">7</text>
+<text x="200" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Nov 07</text>
+<rect x="280" y="163" width="64" height="3" fill="#534f77"/>
+<text x="312" y="153" text-anchor="middle" font-size="18">0</text>
+<text x="312" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Nov 14</text>
+<rect x="392" y="163" width="64" height="3" fill="#534f77"/>
+<text x="424" y="153" text-anchor="middle" font-size="18">0</text>
+<text x="424" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Nov 21</text>
+<rect x="504" y="78" width="64" height="88" fill="#ffbe82"/>
+<text x="536" y="68" text-anchor="middle" font-size="18">7</text>
+<text x="536" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Nov 28</text>
+<rect x="616" y="163" width="64" height="3" fill="#534f77"/>
+<text x="648" y="153" text-anchor="middle" font-size="18">0</text>
+<text x="648" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Dec 05</text>
+<rect x="728" y="163" width="64" height="3" fill="#534f77"/>
+<text x="760" y="153" text-anchor="middle" font-size="18">0</text>
+<text x="760" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Dec 12</text>
+<rect x="840" y="141" width="64" height="25" fill="#ac9bfb"/>
+<text x="872" y="131" text-anchor="middle" font-size="18">2</text>
+<text x="872" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Dec 19</text>
+</svg>
