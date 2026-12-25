@@ -11,9 +11,9 @@ Outside Minecraft, I built [LarpBoard](https://github.com/MayankIsDumb/larpboard
 <sub>Most of my work happens behind closed doors.</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-analytics.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-analytics-light.svg">
-  <img alt="Public and private aggregate GitHub repository, contribution activity and commit metrics with separately scaled radar" src="assets/profile-analytics-light.svg" width="820">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-analytics-transparent-dark.svg?v=a928c02aba4b">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-analytics-light.svg?v=0bc7efa03710">
+  <img alt="Public and private aggregate GitHub repository, contribution activity and commit metrics with separately scaled radar" src="assets/profile-analytics-light.svg?v=0bc7efa03710" width="820">
 </picture>
 
 ![A cat at a laptop says “just a tiny fix” and gets 37 compilation errors as the room catches fire.](assets/fix.gif)
