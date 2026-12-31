@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 216" width="960" height="216" font-family="monospace" fill="#fff2df">
 <rect width="960" height="216" fill="#151831"/>
-<text x="30" y="37" font-size="23" font-weight="bold">607 commits · public + private</text>
-<text x="930" y="36" font-size="17" text-anchor="end" fill="#d4c5ef">8 weeks through Dec 28, 2026</text>
-<rect x="56" y="103" width="64" height="63" fill="#ac9bfb"/>
-<text x="88" y="93" text-anchor="middle" font-size="18">110</text>
-<text x="88" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Nov 03</text>
-<rect x="168" y="119" width="64" height="47" fill="#ac9bfb"/>
-<text x="200" y="109" text-anchor="middle" font-size="18">81</text>
-<text x="200" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Nov 10</text>
-<rect x="280" y="126" width="64" height="40" fill="#ac9bfb"/>
-<text x="312" y="116" text-anchor="middle" font-size="18">69</text>
-<text x="312" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Nov 17</text>
-<rect x="392" y="153" width="64" height="13" fill="#ac9bfb"/>
-<text x="424" y="143" text-anchor="middle" font-size="18">23</text>
-<text x="424" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Nov 24</text>
-<rect x="504" y="133" width="64" height="33" fill="#ac9bfb"/>
-<text x="536" y="123" text-anchor="middle" font-size="18">58</text>
-<text x="536" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Dec 01</text>
-<rect x="616" y="107" width="64" height="59" fill="#ac9bfb"/>
-<text x="648" y="97" text-anchor="middle" font-size="18">103</text>
-<text x="648" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Dec 08</text>
-<rect x="728" y="160" width="64" height="6" fill="#ac9bfb"/>
-<text x="760" y="150" text-anchor="middle" font-size="18">10</text>
-<text x="760" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Dec 15</text>
+<text x="30" y="37" font-size="23" font-weight="bold">739 commits · public + private</text>
+<text x="930" y="36" font-size="17" text-anchor="end" fill="#d4c5ef">8 weeks through Dec 31, 2026</text>
+<rect x="56" y="135" width="64" height="31" fill="#ac9bfb"/>
+<text x="88" y="125" text-anchor="middle" font-size="18">91</text>
+<text x="88" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Nov 06</text>
+<rect x="168" y="126" width="64" height="40" fill="#ac9bfb"/>
+<text x="200" y="116" text-anchor="middle" font-size="18">116</text>
+<text x="200" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Nov 13</text>
+<rect x="280" y="163" width="64" height="3" fill="#ac9bfb"/>
+<text x="312" y="153" text-anchor="middle" font-size="18">1</text>
+<text x="312" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Nov 20</text>
+<rect x="392" y="148" width="64" height="18" fill="#ac9bfb"/>
+<text x="424" y="138" text-anchor="middle" font-size="18">51</text>
+<text x="424" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Nov 27</text>
+<rect x="504" y="131" width="64" height="35" fill="#ac9bfb"/>
+<text x="536" y="121" text-anchor="middle" font-size="18">102</text>
+<text x="536" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Dec 04</text>
+<rect x="616" y="153" width="64" height="13" fill="#ac9bfb"/>
+<text x="648" y="143" text-anchor="middle" font-size="18">37</text>
+<text x="648" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Dec 11</text>
+<rect x="728" y="136" width="64" height="30" fill="#ac9bfb"/>
+<text x="760" y="126" text-anchor="middle" font-size="18">86</text>
+<text x="760" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Dec 18</text>
 <rect x="840" y="78" width="64" height="88" fill="#ffbe82"/>
-<text x="872" y="68" text-anchor="middle" font-size="18">153</text>
-<text x="872" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Dec 22</text>
+<text x="872" y="68" text-anchor="middle" font-size="18">255</text>
+<text x="872" y="195" text-anchor="middle" font-size="17" fill="#d4c5ef">Dec 25</text>
 </svg>
